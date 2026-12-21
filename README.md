@@ -1,6 +1,6 @@
 # FJ Thinking-xidinghui
 
-西鼎会推广宣传专用公开 Skill，当前版本 v1.1.0。
+西鼎会推广宣传专用公开 Skill，当前版本 v1.2.0。
 
 [直接读取完整 Skill](https://raw.githubusercontent.com/Jamesczw/fj-thinking-xidinghui-public/main/SKILL.md)
 
@@ -11,3 +11,5 @@
 ## 模拟审稿
 
 示例：请用 $fj-thinking-xidinghui 模拟 FJ 审核这条西鼎会招商视频，先用会议口吻指出最影响参会意愿的地方，再给出可替换的开场。
+
+可要求“请把相关文稿原句单列，再给模拟审稿和替换稿”。
