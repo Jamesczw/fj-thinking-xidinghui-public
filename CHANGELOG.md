@@ -1,5 +1,9 @@
 # Release history
 
+## v1.3.0
+
+新增六项历史事件、顶层目标与心智定义、按时点交叉验证和增量记录流程。
+
 ## v1.2.0
 
 新增文稿原句摘录、对应审稿提示和引用规范。
@@ -13,4 +17,3 @@
 - Initial public, standalone edition for link-based use.
 - 15 application rules covering communications, copy, design and video.
 - Scoped to Xidinghui promotional tasks and explicit invocation.
-
