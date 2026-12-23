@@ -1,6 +1,32 @@
 # FJ Thinking-xidinghui
 
-西鼎会推广宣传专用公开 Skill，当前版本 v1.7.0。
+西鼎会推广宣传专用公开 Skill，当前版本 v1.9.0。
+
+## 策划与审稿示例
+
+$fj-thinking-xidinghui 对照已确认的议程，分别为熟悉渠道的工业负责人和连锁选品人找一个切入点。检查四轮传播分别增加了什么，指出可删的重复内容和需要补证的地方。
+
+## 脚本与文案调用示例
+
+- $fj-thinking-xidinghui 按这份已确认的议程写一版 30 秒视频脚本，列出可拍动作、文案与证据缺口。
+- $fj-thinking-xidinghui 拆解参考片的开场和转折，按西鼎会受众重写成 15 秒脚本，保留指定结尾。
+- $fj-thinking-xidinghui 只借鉴参考文案的语气和长短句，重写邀请函首段，正文保持不变。
+
+## Codex 安装与调用
+
+用户明确要求安装或更新时，默认安装到当前用户的 `~/.agents/skills/fj-thinking-xidinghui/`，供所有项目手动调用。用户指定项目范围时遵循其指定。更新前检查已有同名技能，保留本地修改，避免用公开版覆盖团队完整版。仅阅读链接或执行创作时不改安装目录。
+
+保证目录根部有 `SKILL.md`，保留包内配套文件。单文件版安装时在技能目录下创建 `agents/openai.yaml`，内容如下。
+
+```yaml
+interface:
+  display_name: "FJ Thinking-xidinghui"
+  short_description: "西鼎会推广策划、创作与审稿"
+policy:
+  allow_implicit_invocation: false
+```
+
+安装后核对路径、版本与调用策略。在其他项目输入 `$fj-thinking-xidinghui` 调用。未出现时重启 Codex。无法写入用户目录时说明限制，不宣称安装成功。
 
 [直接读取完整 Skill](https://raw.githubusercontent.com/Jamesczw/fj-thinking-xidinghui-public/main/SKILL.md)
 
